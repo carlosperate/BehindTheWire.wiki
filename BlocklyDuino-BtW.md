@@ -47,4 +47,4 @@ Examples that use the Behind the Wire kit can be found in the [Behind the Wire r
 [6]: http://arduino.cc/en/Guide/HomePage
 [7]: https://github.com/BehindTheWire/BehindTheWire/wiki/Configure-Java-to-run-Applet
 [8]: https://github.com/carlosperate/BehindTheWire/tree/master/visual_programming
-[9]: https://github.com/carlosperate/BehindTheWire/wiki/BlocklyDuino-BtW-Create-New-Block
+[9]: https://github.com/carlosperate/BehindTheWire/wiki/BlocklyDuino-BtW:-Create-New-Blocks
